@@ -135,4 +135,4 @@ routes/web.php
 ```
 
 ## License
-MIT (or your preferred license)
+MIT
